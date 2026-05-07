@@ -1,0 +1,95 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body.dark{
+    background-color: #111;
+    color:white
+}
+body.dark .box{
+    border-color:white
+}
+body.dark .heading{
+    color:aquamarine
+}
+body.dark .boxes{
+    border-color: wheat;
+}
+
+.boxes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 450px;
+    width: 450px;
+    border: 5px solid black;
+    text-align: center;
+}
+.box{
+    width:180px;
+    height:180px;
+    border: 5px solid black;
+    border-radius: 15%;
+}
+.crimson{
+    background-color: crimson;
+}
+.green{
+    background-color:forestgreen;
+}
+.yellow{
+    background-color:darkorange;
+}
+.blue{
+    background-color:cornflowerblue;
+}
+.heading{
+    color: navy;
+    font-size: 60px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    left: 75px;
+}
+.flash{
+    background-color: white;
+}
+.game-over{
+    background-color: red;
+}
+h3{
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#toggle{
+    background:#e0e0e0;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20px;
+    box-shadow: 5px 5px 15px #b8b9be,inset -5px -5px 15px #ffffff;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+#toggle:hover{
+    box-shadow: 5px 5px 15px #b8b9be, inset -5px -5px 15px #fff
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+#toggle{
+    position: relative;
+    left: 350px;
+}
+h3{
+    display: inline;
+}
